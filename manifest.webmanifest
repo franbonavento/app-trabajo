@@ -1,0 +1,25 @@
+{
+  "name": "Registro de trabajos - Soporte & Data",
+  "short_name": "Mis trabajos",
+  "description": "Registro personal de trabajos de soporte técnico y Data/BI.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
